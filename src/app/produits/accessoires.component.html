@@ -1,0 +1,27 @@
+<div class="container">
+    <div class="card shadow mb-4">
+        <div class="card-body">
+               <table class="table table-striped">
+                 <thead>
+                    <tr>
+                        <th>Liste des Accessoires</th>
+                    </tr>
+                </thead>
+          <tr> <th>Id</th><th>Nom</th><th>couleur</th> <th>Prix</th>  <th>Date Création</th> </tr>
+               
+                @for (accessoire of accessoires; track accessoire)
+                {
+                <tbody>
+                     <tr >
+                            <td>{{accessoire.idAccess}}</td>
+                            <td>{{accessoire.nomAccess}}</td>
+                            <td>{{accessoire.couleurAccess}}</td>
+                            <td>{{accessoire.prixAccess}}</td>
+                            <td>{{accessoire.dateSortieAccess | date:'dd/MM/yyyy'}}</td>
+                          </tr>                                    
+                </tbody>
+                }
+            </table>
+        </div>
+    </div>
+</div>
